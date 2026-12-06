@@ -1,4 +1,4 @@
-# dependency update PRs every Sunday at 18:00 UK time for this repo's two ecosystems: pip for the requirements.txt
+# dependency update PRs on the first day of each month at 18:00 UK time for this repo's two ecosystems: pip for the requirements.txt
 # used by the profile scripts and GitHub Actions for the workflow action versions. Major
 # version bumps are ignored across both, since a breaking change should never land
 # automatically, matching the pattern used across the rest of the fleet.
@@ -8,8 +8,7 @@ updates:
   - package-ecosystem: pip
     directory: /
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 5
@@ -34,8 +33,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: sunday
+      interval: monthly
       time: "18:00"
       timezone: Europe/London
     open-pull-requests-limit: 5
