@@ -20,8 +20,6 @@
   <a href="https://isaacadjei.me/links">Links</a>
   &nbsp;&bull;&nbsp;
   <a href="https://isaacadjei.me/all-pages">More</a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://github.com/zaccesssbot">Bot</a>
 </p>
 
 <!--
@@ -35,6 +33,15 @@
   <source media="(prefers-color-scheme: light)" srcset="profile/profile-light.svg?v=18">
   <img alt="Isaac Adjei's GitHub Profile" src="profile/profile.svg?v=18" width="100%">
 </picture>
+
+<p align="center">
+  <a href="https://isaacadjei.me/open-source">Open source</a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://isaacadjei.me/install">Install</a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://isaacadjei.me/releases">Releases</a>
+</p>
+
 <!-- I'm keeping this SVG but muting it for now. I'll uncomment it when I want it back -->
 <!--
 <picture>
