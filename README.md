@@ -37,6 +37,10 @@
 <p align="center">
   <a href="https://isaacadjei.me/open-source">Open source</a>
   &nbsp;&bull;&nbsp;
+  <a href="https://isaacadjei.me/research">Research</a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://isaacadjei.me/publications">Publications</a>
+  &nbsp;&bull;&nbsp;
   <a href="https://isaacadjei.me/install">Install</a>
   &nbsp;&bull;&nbsp;
   <a href="https://isaacadjei.me/releases">Releases</a>
